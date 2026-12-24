@@ -530,13 +530,15 @@
   if ($('[data-hero]')) intro.from('[data-hero]', { y: 24, opacity: 0, duration: .8, stagger: .1 }, '-=.7');
   if ($('#slideNav')) intro.from('#slideNav', { opacity: 0, duration: .6 }, '-=.4');
 
-  G.set('[data-a]', { opacity: 0 });
-  ST.batch('[data-a]', {
+  // phones: no fade-in on scroll, so a fast swipe never shows an empty section
+  const PHONE = matchMedia('(max-width:640px)').matches;
+  if (!PHONE) G.set('[data-a]', { opacity: 0 });
+  if (!PHONE) ST.batch('[data-a]', {
     start: 'top 90%', once: true,
     onEnter: els => G.fromTo(els, { y: 36, opacity: 0 }, { y: 0, opacity: 1, duration: .8, stagger: .08, ease: 'power3.out', overwrite: true, clearProps: 'transform' }),
   });
 
-  $$('[data-img]').forEach(el => G.fromTo(el, { clipPath: 'inset(12% 0 12% 0 round 12px)', opacity: 0 }, { clipPath: 'inset(0% 0 0% 0 round 12px)', opacity: 1, duration: 1.1, ease: 'power3.out', scrollTrigger: { trigger: el, start: 'top 88%', once: true } }));
+  if (!PHONE) $$('[data-img]').forEach(el => G.fromTo(el, { clipPath: 'inset(12% 0 12% 0 round 12px)', opacity: 0 }, { clipPath: 'inset(0% 0 0% 0 round 12px)', opacity: 1, duration: 1.1, ease: 'power3.out', scrollTrigger: { trigger: el, start: 'top 88%', once: true } }));
   if ($('.collage .b')) G.to('.collage .b', { yPercent: -10, ease: 'none', scrollTrigger: { trigger: '.collage', start: 'top bottom', end: 'bottom top', scrub: true } });
 
   $$('[data-n]').forEach(b => {
