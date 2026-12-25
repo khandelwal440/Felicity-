@@ -71,16 +71,16 @@
     WHY: [['250+ brands, 4,000+ projects', 'Our top clients are our longest-standing relationships.'], ['India & overseas', 'Two offices. A nationwide network. A world of possibilities.'], ['Design & data in-house', 'Well-equipped offices and ample resources.'], ['A decade of marketing', 'In-depth understanding of Indian consumers.'], ['Top-notch service', 'Half of our team has been here almost a decade.']],
     // client logos, one row per sector (images/clients/)
     CLIENT_GROUPS: [
-      ['Banking & Finance', [['HDFC Bank', 'hdfc-bank.svg'], ['IDFC First Bank', 'idfc-first-bank.svg'], ['ICICI Bank', 'icici-bank.svg'], ['Axis Bank', 'axis-bank.svg'], ['AU Small Finance Bank', 'au-bank.svg']]],
-      ['Automobiles', [['TVS Motor Company', 'tvs.svg'], ['Bajaj', 'bajaj.svg'], ['Maruti Suzuki', 'maruti-suzuki.svg'], ['Mahindra', 'mahindra.svg'], ['Suzuki', 'suzuki.svg'], ['Harley-Davidson', 'harley-davidson.svg'], ['Ultraviolette', 'ultraviolette.svg'], ['Mercedes-Benz', 'mercedes.svg'], ['Volkswagen', 'volkswagen.svg'], ['BMW', 'bmw.svg'], ['Bosch', 'bosch.svg']]],
-      ['Consumer Electronics', [['HP', 'hp.svg'], ['Nokia', 'nokia.svg'], ['Samsung', 'samsung.png'], ['Intel', 'intel.svg'], ['Tata Electronics', 'tata-electronics.svg'], ['Cisco', 'cisco.svg'], ['Google', 'google.svg'], ['Dish TV', 'dish-tv.svg'], ['Tata Sky', 'tata-sky.png']]],
-      ['Retail', [['Big Bazaar', 'big-bazaar.svg'], ['Central', 'central.png'], ['Nothing Before Coffee', 'nothing-before-coffee.png']]],
-      ['Telecom', [['Tata Indicom', 'tata-indicom.svg'], ['Tata Docomo', 'tata-docomo.png'], ['Vi', 'vi.svg'], ['Idea', 'idea.svg'], ['Airtel', 'airtel.svg'], ['Jio', 'jio.svg'], ['Samsung', 'samsung.png']]],
-      ['FMCG', [['Lifebuoy', 'lifebuoy.png'], ['Snickers', 'snickers.svg'], ['7UP', '7up.svg'], ['Dabur', 'dabur.svg'], ['Britannia', 'britannia.svg'], ['Lux', 'lux.png'], ['Pepsi', 'pepsi.svg'], ['Coca-Cola', 'coca-cola.svg'], ["Kwality Wall's", 'kwality-walls.svg'], ['Sunsilk', 'sunsilk.png']]],
-      ['Insurance', [['HDFC Ergo', 'hdfc-ergo.svg'], ['Max Bupa', 'max-bupa.svg'], ['Exide Life', 'exide-life.svg'], ['Apollo Munich', 'apollo-munich.png'], ['Bharti AXA', 'bharti-axa.svg'], ['Futures First', 'futures-first.svg']]],
-      ['Liquor & Tobacco', [['Godfrey Phillips India', 'godfrey-phillips.svg'], ['ITC', 'itc.svg'], ['Bacardi', 'bacardi.svg'], ['Budweiser', 'budweiser.svg'], ['Pernod Ricard', 'pernod-ricard.svg'], ['Diageo', 'diageo.svg'], ['Kingfisher', 'kingfisher.svg']]],
-      ['Real Estate', [['DLF', 'dlf.svg'], ['UltraTech Cement', 'ultratech.svg'], ['Nuvoco', 'nuvoco.png'], ['JSW', 'jsw.svg']]],
-      ['Services', [['Uber', 'uber.svg'], ['Dawaa Dost', 'dawaa-dost.png'], ['Deloitte', 'deloitte.svg']]],
+      ['Banking & Finance', [['HDFC Bank', 'hdfc-bank.svg'], ['ICICI Bank', 'icici-bank.svg'], ['Axis Bank', 'axis-bank.svg'], ['AU Small Finance Bank', 'au-bank.svg']]],
+      ['Automobiles', [['TVS Motor Company', 'tvs.svg'], ['Bajaj', 'bajaj.svg'], ['Suzuki', 'suzuki.svg'], ['Tata Motors', 'tata-motors.svg'], ['Hero MotoCorp', 'hero.svg'], ['Ultraviolette', 'ultraviolette.svg'], ['Bosch', 'bosch.svg']]],
+      ['Consumer Electronics', [['HP', 'hp.svg'], ['Samsung', 'samsung.png'], ['Intel', 'intel.svg'], ['Tata Electronics', 'tata-electronics.svg'], ['Nikon', 'nikon.svg']]],
+      ['Retail', [['Nothing Before Coffee', 'nothing-before-coffee.png'], ['DealShare', 'dealshare.png'], ['Montblanc', 'montblanc.svg'], ["Domino's", 'dominos.svg']]],
+      ['Telecom', [['Tata Indicom', 'tata-indicom.svg'], ['Tata Docomo', 'tata-docomo.png'], ['Samsung', 'samsung.png']]],
+      ['FMCG', [['Coca-Cola', 'coca-cola.svg']]],
+      ['Insurance', [['HDFC Ergo', 'hdfc-ergo.svg'], ['Exide Life', 'exide-life.svg'], ['Apollo Munich', 'apollo-munich.png'], ['Futures First', 'futures-first.svg']]],
+      ['Liquor & Tobacco', [['Pernod Ricard', 'pernod-ricard.svg'], ['Diageo', 'diageo.svg']]],
+      ['Real Estate', []],
+      ['Services', [['Dawaa Dost', 'dawaa-dost.png'], ['Asian Paints', 'asian-paints.svg'], ['Mahima Group', 'mahima-group.png'], ['Genus Power', 'genus.png'], ['The Times of India', 'times-of-india.svg'], ['Jaipur Jewellery Show', 'jaipur-jewellery-show.png'], ['Jai Club', 'jai-club.png'], ['Poornima University', 'poornima-university.png'], ['Homoeopathy University', 'homoeopathy-university.png'], ['Fluent India', 'fluent-india.png']]],
     ],
     // agency & media partner logos (images/partners/)
     PARTNERS: [
