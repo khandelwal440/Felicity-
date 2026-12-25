@@ -73,11 +73,11 @@
     CLIENT_GROUPS: [
       ['Banking, Finance & Insurance', [['HDFC Bank', 'hdfc-bank.svg'], ['ICICI Bank', 'icici-bank.svg'], ['Axis Bank', 'axis-bank.svg'], ['AU Small Finance Bank', 'au-bank.svg'], ['HDFC Ergo', 'hdfc-ergo.svg'], ['Exide Life', 'exide-life.svg'], ['Apollo Munich', 'apollo-munich.png'], ['Futures First', 'futures-first.svg']]],
       ['Automobiles', [['TVS Motor Company', 'tvs.svg'], ['Bajaj', 'bajaj.svg'], ['Suzuki', 'suzuki.svg'], ['Tata Motors', 'tata-motors.svg'], ['Hero MotoCorp', 'hero.svg'], ['Ultraviolette', 'ultraviolette.svg'], ['Bosch', 'bosch.svg']]],
-      ['Electronics, Power & Telecom', [['HP', 'hp.svg'], ['Samsung', 'samsung.png'], ['Intel', 'intel.svg'], ['Tata Electronics', 'tata-electronics.svg'], ['Nikon', 'nikon.svg'], ['Genus Power', 'genus.png'], ['Tata Indicom', 'tata-indicom.svg'], ['Tata Docomo', 'tata-docomo.png']]],
+      ['Electronics, Power & Telecom', [['HP', 'hp.svg'], ['Samsung', 'samsung.png'], ['Intel', 'intel.svg'], ['Tata Electronics', 'tata-electronics.svg'], ['Genus Power', 'genus.png'], ['Tata Indicom', 'tata-indicom.svg'], ['Tata Docomo', 'tata-docomo.png']]],
       ['Food, Beverages & Retail', [["Domino's", 'dominos.svg'], ['Nothing Before Coffee', 'nothing-before-coffee.png'], ['Coca-Cola', 'coca-cola.svg'], ['Pernod Ricard', 'pernod-ricard.svg'], ['Diageo', 'diageo.svg'], ['DealShare', 'dealshare.png'], ['Dawaa Dost', 'dawaa-dost.png'], ['Montblanc', 'montblanc.svg']]],
-      ['Education', [['Poornima University', 'poornima-university.png'], ['Homoeopathy University', 'homoeopathy-university.png'], ['Fluent India', 'fluent-india.png']]],
+      ['Education', [['Poornima University', 'poornima-university.png'], ['Homoeopathy University', 'homoeopathy-university.png']]],
       ['Media, Exhibitions & Clubs', [['The Times of India', 'times-of-india.svg'], ['Jaipur Jewellery Show', 'jaipur-jewellery-show.png'], ['Jai Club', 'jai-club.png']]],
-      ['Real Estate & Paints', [['Mahima Group', 'mahima-group.png'], ['Asian Paints', 'asian-paints.svg']]],
+      ['Real Estate, Paints & Building', [['SSBC Group', 'ssbc-group.png'], ['Asian Paints', 'asian-paints.svg'], ['Nircon', 'nircon.png']]],
     ],
     // agency & media partner logos (images/partners/)
     PARTNERS: [
