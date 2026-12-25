@@ -69,18 +69,15 @@
     NUMS: [['125', '+', 'Conferences delivered for Nokia'], ['450', '', 'Guests at the AU Financiers meet in Goa'], ['250', '+', 'TVS AOG breakfast rides'], ['100', '+', 'TVS Apache stunt shows across India'], ['15500', ' ft', 'World-record stunt show at Komic, Spiti'], ['200', '+', 'School & college contact programmes']],
     STEPS: [['Fresh ideas', 'We start by understanding your vision, audience, and objectives before developing a creative concept tailored to your needs.'], ['Meticulous planning', 'From organizing information and developing creative concepts to managing complex logistics, we bring every element together under one roof.'], ['Flawless execution', 'It means turning an idea into reality while ensuring that everything happens exactly as planned — from the smallest detail to the biggest production element.'], ['Lasting impression', 'It\'s not just about hosting a beautiful event; it\'s about creating emotions, experiences, and moments that stay with people.']],
     WHY: [['250+ brands, 4,000+ projects', 'Our top clients are our longest-standing relationships.'], ['India & overseas', 'Two offices. A nationwide network. A world of possibilities.'], ['Design & data in-house', 'Well-equipped offices and ample resources.'], ['A decade of marketing', 'In-depth understanding of Indian consumers.'], ['Top-notch service', 'Half of our team has been here almost a decade.']],
-    // client logos, one row per sector (images/clients/)
+    // client logos by industry (images/clients/): shown as one grid, in this order
     CLIENT_GROUPS: [
-      ['Banking & Finance', [['HDFC Bank', 'hdfc-bank.svg'], ['ICICI Bank', 'icici-bank.svg'], ['Axis Bank', 'axis-bank.svg'], ['AU Small Finance Bank', 'au-bank.svg']]],
+      ['Banking, Finance & Insurance', [['HDFC Bank', 'hdfc-bank.svg'], ['ICICI Bank', 'icici-bank.svg'], ['Axis Bank', 'axis-bank.svg'], ['AU Small Finance Bank', 'au-bank.svg'], ['HDFC Ergo', 'hdfc-ergo.svg'], ['Exide Life', 'exide-life.svg'], ['Apollo Munich', 'apollo-munich.png'], ['Futures First', 'futures-first.svg']]],
       ['Automobiles', [['TVS Motor Company', 'tvs.svg'], ['Bajaj', 'bajaj.svg'], ['Suzuki', 'suzuki.svg'], ['Tata Motors', 'tata-motors.svg'], ['Hero MotoCorp', 'hero.svg'], ['Ultraviolette', 'ultraviolette.svg'], ['Bosch', 'bosch.svg']]],
-      ['Consumer Electronics', [['HP', 'hp.svg'], ['Samsung', 'samsung.png'], ['Intel', 'intel.svg'], ['Tata Electronics', 'tata-electronics.svg'], ['Nikon', 'nikon.svg']]],
-      ['Retail', [['Nothing Before Coffee', 'nothing-before-coffee.png'], ['DealShare', 'dealshare.png'], ['Montblanc', 'montblanc.svg'], ["Domino's", 'dominos.svg']]],
-      ['Telecom', [['Tata Indicom', 'tata-indicom.svg'], ['Tata Docomo', 'tata-docomo.png'], ['Samsung', 'samsung.png']]],
-      ['FMCG', [['Coca-Cola', 'coca-cola.svg']]],
-      ['Insurance', [['HDFC Ergo', 'hdfc-ergo.svg'], ['Exide Life', 'exide-life.svg'], ['Apollo Munich', 'apollo-munich.png'], ['Futures First', 'futures-first.svg']]],
-      ['Liquor & Tobacco', [['Pernod Ricard', 'pernod-ricard.svg'], ['Diageo', 'diageo.svg']]],
-      ['Real Estate', []],
-      ['Services', [['Dawaa Dost', 'dawaa-dost.png'], ['Asian Paints', 'asian-paints.svg'], ['Mahima Group', 'mahima-group.png'], ['Genus Power', 'genus.png'], ['The Times of India', 'times-of-india.svg'], ['Jaipur Jewellery Show', 'jaipur-jewellery-show.png'], ['Jai Club', 'jai-club.png'], ['Poornima University', 'poornima-university.png'], ['Homoeopathy University', 'homoeopathy-university.png'], ['Fluent India', 'fluent-india.png']]],
+      ['Electronics, Power & Telecom', [['HP', 'hp.svg'], ['Samsung', 'samsung.png'], ['Intel', 'intel.svg'], ['Tata Electronics', 'tata-electronics.svg'], ['Nikon', 'nikon.svg'], ['Genus Power', 'genus.png'], ['Tata Indicom', 'tata-indicom.svg'], ['Tata Docomo', 'tata-docomo.png']]],
+      ['Food, Beverages & Retail', [["Domino's", 'dominos.svg'], ['Nothing Before Coffee', 'nothing-before-coffee.png'], ['Coca-Cola', 'coca-cola.svg'], ['Pernod Ricard', 'pernod-ricard.svg'], ['Diageo', 'diageo.svg'], ['DealShare', 'dealshare.png'], ['Dawaa Dost', 'dawaa-dost.png'], ['Montblanc', 'montblanc.svg']]],
+      ['Education', [['Poornima University', 'poornima-university.png'], ['Homoeopathy University', 'homoeopathy-university.png'], ['Fluent India', 'fluent-india.png']]],
+      ['Media, Exhibitions & Clubs', [['The Times of India', 'times-of-india.svg'], ['Jaipur Jewellery Show', 'jaipur-jewellery-show.png'], ['Jai Club', 'jai-club.png']]],
+      ['Real Estate & Paints', [['Mahima Group', 'mahima-group.png'], ['Asian Paints', 'asian-paints.svg']]],
     ],
     // agency & media partner logos (images/partners/)
     PARTNERS: [
